@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172b4d">
+    <meta name="description" content="A simple two-way meters and feet-and-inches converter.">
+    <title>Length Converter</title>
+    <link rel="icon" href="icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <script src="converter.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <div class="brand-mark" aria-hidden="true">↔</div>
+        <p class="eyebrow">LENGTH CONVERTER</p>
+        <h1>Meters <span aria-hidden="true">↔</span> feet &amp; inches</h1>
+        <p class="intro">A straightforward conversion, without decimal feet.</p>
+      </header>
+
+      <section class="converter" aria-label="Two-way length converter">
+        <div class="unit-card">
+          <label for="meters">Meters</label>
+          <div class="input-wrap">
+            <input id="meters" name="meters" type="number" inputmode="decimal" min="0" step="any" placeholder="0" autocomplete="off">
+            <span class="unit-suffix" aria-hidden="true">m</span>
+          </div>
+        </div>
+
+        <div class="conversion-mark" aria-hidden="true">↕</div>
+
+        <fieldset class="unit-card imperial-card">
+          <legend>Feet &amp; inches</legend>
+          <div class="imperial-inputs">
+            <div class="input-wrap">
+              <label class="visually-hidden" for="feet">Feet</label>
+              <input id="feet" name="feet" type="number" inputmode="numeric" min="0" step="1" placeholder="0" autocomplete="off">
+              <span class="unit-suffix" aria-hidden="true">ft</span>
+            </div>
+            <span class="unit-divider" aria-hidden="true">and</span>
+            <div class="input-wrap">
+              <label class="visually-hidden" for="inches">Inches</label>
+              <input id="inches" name="inches" type="number" inputmode="decimal" min="0" step="any" placeholder="0" autocomplete="off">
+              <span class="unit-suffix" aria-hidden="true">in</span>
+            </div>
+          </div>
+          <p class="hint">Inches may be entered as a decimal.</p>
+        </fieldset>
+      </section>
+
+      <p id="message" class="message" role="status" aria-live="polite">Inches are rounded to 2 decimal places.</p>
+      <footer>
+        <p>Enter a value on either side to convert.</p>
+      </footer>
+    </main>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").catch((error) => {
+            console.error("Service worker registration failed:", error);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
