@@ -16,11 +16,13 @@ test("rounds inches to hundredths and carries into feet", () => {
 });
 
 test("converts feet and inches to meters", () => {
-  assert.equal(formatMeters(feetInchesToMeters(5, 6)), "1.6764");
+  assert.equal(formatMeters(feetInchesToMeters(5, 6)), "1.676");
+  assert.equal(formatMeters(1.23456), "1.235");
+  assert.equal(formatMeters(1), "1");
 });
 
 test("normalizes inches above twelve when converting to meters", () => {
-  assert.equal(formatMeters(feetInchesToMeters(2, 14)), "0.9652");
+  assert.equal(formatMeters(feetInchesToMeters(2, 14)), "0.965");
 });
 
 test("rejects negative lengths", () => {

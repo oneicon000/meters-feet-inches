@@ -1,4 +1,4 @@
-const CACHE_NAME = "length-converter-v1";
+const CACHE_NAME = "length-converter-v2";
 const APP_FILES = [
   "./",
   "./index.html",

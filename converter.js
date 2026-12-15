@@ -25,7 +25,7 @@
   }
 
   function formatMeters(meters) {
-    return String(Number(meters.toFixed(4)));
+    return String(Number(meters.toFixed(3)));
   }
 
   const api = { metersToFeetInches, feetInchesToMeters, formatMeters };

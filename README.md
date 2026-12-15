@@ -2,6 +2,7 @@
 
 A lightweight, installable two-way converter for meters and feet/inches. Inch
 remainders are rounded to two decimal places instead of showing decimal feet.
+Meter results are rounded to three decimal places.
 
 ## Run locally
 

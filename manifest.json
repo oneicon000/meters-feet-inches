@@ -1,12 +1,12 @@
 {
-  "name": "Meters to Feet & Inches",
-  "short_name": "Length Convert",
+  "name": "Meters-Feet",
+  "short_name": "Meters-Feet",
   "description": "Convert meters and feet-and-inches in either direction.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f2f5fa",
-  "theme_color": "#172b4d",
+  "background_color": "#e9e6ef",
+  "theme_color": "#5b3b82",
   "icons": [
     {
       "src": "icon-192.png",
