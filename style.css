@@ -233,3 +233,60 @@ footer p {
     padding-inline: 9px;
   }
 }
+
+body:has(input:focus) {
+  min-height: 100dvh;
+  padding: 8px 12px;
+  align-items: start;
+}
+
+.app:has(input:focus) {
+  padding: 14px 18px;
+  border-radius: 20px;
+}
+
+.app:has(input:focus) .brand-mark,
+.app:has(input:focus) .eyebrow,
+.app:has(input:focus) .intro,
+.app:has(input:focus) footer,
+.app:has(input:focus) .hint {
+  display: none;
+}
+
+.app:has(input:focus) h1 {
+  margin-bottom: 10px;
+  font-size: 1.35rem;
+}
+
+.app:has(input:focus) .converter {
+  gap: 5px;
+}
+
+.app:has(input:focus) .unit-card {
+  padding: 9px 12px;
+  border-radius: 14px;
+}
+
+.app:has(input:focus) .unit-card > label,
+.app:has(input:focus) .unit-card legend {
+  margin-bottom: 5px;
+  font-size: 0.82rem;
+}
+
+.app:has(input:focus) input {
+  padding-block: 8px;
+  font-size: 1.05rem;
+}
+
+.app:has(input:focus) .conversion-mark {
+  width: 25px;
+  height: 25px;
+  margin: -2px auto;
+  font-size: 0.9rem;
+}
+
+.app:has(input:focus) .message {
+  min-height: 0;
+  margin-top: 7px;
+  font-size: 0.76rem;
+}
